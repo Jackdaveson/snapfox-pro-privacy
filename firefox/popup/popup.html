@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SnapFox Pro</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="../icons/icon-32.png" alt="SnapFox Pro" class="brand-icon" />
+        <div class="brand-text">
+          <div class="brand-title">SnapFox Pro <span class="badge-ff">Firefox</span></div>
+          <div id="pageTitle" class="page-subtitle" title="" data-i18n="readingTab">正在读取当前标签页...</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="btnScan" class="icon-btn" data-i18n-title="tipScan" title="重新深度扫描页面媒体">↻</button>
+        <button id="btnSidebar" class="icon-btn" data-i18n-title="tipSidebar" title="在 Firefox 侧边栏打开">◧</button>
+        <button id="btnLang" class="icon-btn" data-i18n-title="tipLang" title="切换语言 (中 / EN)">🌐</button>
+        <button id="btnTheme" class="icon-btn" data-i18n-title="tipTheme" title="切换深色/浅色主题">◐</button>
+        <button id="btnClear" class="icon-btn" data-i18n-title="tipClear" title="清空当前页嗅探记录">⌫</button>
+        <button id="btnOptions" class="icon-btn" data-i18n-title="tipOptions" title="扩展设置">⚙</button>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="video"><span data-i18n="tabVideo">视频</span> <span class="tab-count" id="cnt-video">0</span></button>
+      <button class="tab" data-tab="live"><span data-i18n="tabLive">直播</span> <span class="tab-count" id="cnt-live">0</span></button>
+      <button class="tab" data-tab="audio"><span data-i18n="tabAudio">音频</span> <span class="tab-count" id="cnt-audio">0</span></button>
+      <button class="tab" data-tab="subtitle"><span data-i18n="tabSubtitle">字幕</span> <span class="tab-count" id="cnt-subtitle">0</span></button>
+      <button class="tab" data-tab="image"><span data-i18n="tabImage">图片</span> <span class="tab-count" id="cnt-image">0</span></button>
+      <button class="tab" data-tab="queue"><span data-i18n="tabQueue">队列</span> <span class="tab-count accent" id="cnt-queue">0</span></button>
+    </nav>
+
+    <div id="subToolbar" class="sub-toolbar"></div>
+
+    <main id="contentArea" class="content-area">
+      <div class="empty-state" data-i18n="sniffingLoading">正在嗅探当前页面的媒体资源...</div>
+    </main>
+
+    <footer class="log-drawer" id="logDrawer">
+      <button id="btnToggleLog" class="log-toggle">
+        <span data-i18n="logDrawerTitle">技术日志与状态</span>
+        <span id="logLatest" class="log-preview" data-i18n="logReady">就绪</span>
+        <span id="logChevron">▴</span>
+      </button>
+      <div id="logBody" class="log-body hidden">
+        <div id="logList" class="log-list"></div>
+      </div>
+    </footer>
+
+    <div id="toastContainer" class="toast-container"></div>
+  </div>
+
+  <script src="../shared/i18n.js"></script>
+  <script src="../shared/utils.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

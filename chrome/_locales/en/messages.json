@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "SnapFox Pro - Media Sniffer & Downloader"
+  },
+  "extShortName": {
+    "message": "SnapFox Pro"
+  },
+  "extDescription": {
+    "message": "Local non-DRM media sniffer & downloader for Chrome: MP4, HLS (m3u8), DASH (mpd), live WebM, SRT subtitles & image ZIP."
+  },
+  "actionTitle": {
+    "message": "SnapFox Pro - Media Sniffer & Downloader"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "extName": {
+    "message": "SnapFox Pro - Media Sniffer & Downloader"
+  },
+  "extShortName": {
+    "message": "SnapFox Pro"
+  },
+  "extDescription": {
+    "message": "Local media sniffer and downloader for Firefox: supports non-DRM videos, HLS (m3u8) & DASH (mpd) streams, live recording, audio preview, subtitle SRT conversion, and batch image ZIP export."
+  },
+  "actionTitle": {
+    "message": "SnapFox Pro - Media Sniffer & Downloader"
+  },
+  "sidebarTitle": {
+    "message": "SnapFox Pro Media Panel"
+  }
+}

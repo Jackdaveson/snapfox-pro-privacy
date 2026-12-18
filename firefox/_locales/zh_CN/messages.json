@@ -1,0 +1,17 @@
+{
+  "extName": {
+    "message": "SnapFox Pro - 全能媒体嗅探与下载器"
+  },
+  "extShortName": {
+    "message": "SnapFox Pro"
+  },
+  "extDescription": {
+    "message": "专为 Firefox 打造的本地媒体嗅探与下载扩展：支持非 DRM 视频、HLS(m3u8) 与 DASH(mpd) 解析下载、直播录制、音频试听、字幕转 SRT 及图片筛选打包。"
+  },
+  "actionTitle": {
+    "message": "SnapFox Pro - 媒体嗅探与下载"
+  },
+  "sidebarTitle": {
+    "message": "SnapFox Pro 媒体面板"
+  }
+}
